@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get Tasks Done</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Get Tasks Done!</h1>
+    </header>
+
+    <main>
+      <h2>My Tasks</h2>
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+
+        <div class="date-picker-wrapper" title="Select deadline date and time">
+          <input type="datetime-local" id="deadlineInput" />
+          <span class="calendar-icon">📅</span>
+        </div>
+
+        <button id="addTaskBtn">Add</button>
+      </div>
+
+      <ul id="taskList"></ul>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

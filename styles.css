@@ -1,0 +1,133 @@
+:root {
+  --bg-color: #0f172a;
+  --card-color: #1e293b;
+  --text-color: #e2e8f0;
+  --accent-color: #3b82f6;
+  --button-color: white;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app-container {
+  background-color: var(--card-color);
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.app-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.task-input {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 15px 0;
+  gap: 8px;
+  align-items: center;
+}
+
+.task-input input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #0f172a;
+  color: var(--text-color);
+}
+
+/* Date picker wrapper for custom icon */
+.date-picker-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.date-picker-wrapper input[type="datetime-local"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #0f172a;
+  color: var(--text-color);
+  padding-right: 35px;
+  cursor: pointer;
+}
+
+/* Hide default calendar icon */
+.date-picker-wrapper input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+}
+
+.calendar-icon {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.task-input button {
+  background-color: var(--accent-color);
+  color: var(--button-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  background-color: #0f172a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-deadline {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-buttons button {
+  background-color: var(--accent-color);
+  border: none;
+  padding: 5px 8px;
+  color: var(--button-color);
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 0.9rem;
+}
